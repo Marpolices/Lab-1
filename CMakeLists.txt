@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.24)
 
-project(this_diffusion_joke_is_pretty_random)
+project(LABA)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
