@@ -21,7 +21,8 @@ int simulateRandomWalk(int steps, mt19937 &rng)
     return position;
 }
 
-int main() {
+int main() 
+{
     vector<int> stepCounts = {10, 100, 1000, 10000, 50000}; 
     const int trials = 10; 
     mt19937 rng(random_device{}());
